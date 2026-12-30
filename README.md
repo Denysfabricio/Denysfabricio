@@ -6,11 +6,13 @@
 </div>
 
 ---
+
 ## Sobre Mim
 
 Sou estudante de programação interessado em desenvolvimento de software, resolução de problemas e tecnologia.
+
 - Atualmente estudando Python.
-- Interessado em Desenvolviento Back-end.
+- Interessado em Desenvolvimento Back-end.
 - Explorando diferentes áreas da programação.
 - Sempre buscando aprender algo novo.
 
@@ -23,7 +25,7 @@ Sou estudante de programação interessado em desenvolvimento de software, resol
 ### Linguagens
 <img src="https://skillicons.dev/icons?i=python,java,js" />
 
-### desenvolvimento Web
+### Desenvolvimento Web
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
 
 ### Ferramentas
@@ -31,18 +33,34 @@ Sou estudante de programação interessado em desenvolvimento de software, resol
 
 </div>
 
---- 
+---
+
 ## Projetos
 
-Em breve, novos projetos serão adicionados aqui!
+### 📅 [agenda-de-voluntarios](https://github.com/Denysfabricio/agenda-de-voluntarios)
+Sistema de gerenciamento de eventos, agendas e escalas de participantes.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+### ✅ [gerenciador-de-tarefas](https://github.com/Denysfabricio/gerenciador-de-tarefas)
+Aplicação web de gerenciamento de tarefas desenvolvida com Python e FastAPI no back-end, SQLite para armazenamento de dados e HTML, CSS e JavaScript no front-end.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ---
+
 ## Estatísticas do GitHub
+
 <div align="center">
 
-<img height="180em" src="https:///api?username=Denysfabricio&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=Denysfabricio&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
 
-<img height="180em" src="https:///api/top-langs/?username=Denysfabricio&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Denysfabricio&layout=compact&theme=tokyonight"/>
 
 </div>
 
@@ -50,7 +68,27 @@ Em breve, novos projetos serão adicionados aqui!
 
 ## 🌎 Onde me encontrar
 
+| Plataforma | Perfil |
+| --- | --- |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Denysfabricio) | [Denysfabricio](https://github.com/Denysfabricio) |
+| [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denys-fabricio-b11320454/) | [Denys Fabricio](https://www.linkedin.com/in/denys-fabricio-b11320454/) |
+
 ---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Denysfabricio/Denysfabricio/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Denysfabricio/Denysfabricio/output/github-snake.svg" />
+  <img alt="Animação da cobrinha no gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/Denysfabricio/Denysfabricio/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
 
 ⭐ Sempre aberto a novos desafios, aprendizados e oportunidades de crescimento na área de tecnologia.
 
+</div>
