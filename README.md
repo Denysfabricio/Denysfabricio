@@ -28,8 +28,11 @@ Sou estudante de programação interessado em desenvolvimento de software, resol
 ### Desenvolvimento Web
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
 
+### Back-end e Banco de Dados
+<img src="https://skillicons.dev/icons?i=fastapi,sqlite" />
+
 ### Ferramentas
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 
 </div>
 
@@ -68,10 +71,13 @@ Aplicação web de gerenciamento de tarefas desenvolvida com Python e FastAPI no
 
 ## 🌎 Onde me encontrar
 
-| Plataforma | Perfil |
-| --- | --- |
-| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Denysfabricio) | [Denysfabricio](https://github.com/Denysfabricio) |
-| [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denys-fabricio-b11320454/) | [Denys Fabricio](https://www.linkedin.com/in/denys-fabricio-b11320454/) |
+<div align="center">
+
+<a href="https://github.com/Denysfabricio" target="_blank"><img src="https://img.shields.io/badge/GitHub-Denysfabricio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub - Denysfabricio" /></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/denys-fabricio-b11320454/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Denys%20Fabricio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Denys Fabricio" /></a>
+
+</div>
 
 ---
 
